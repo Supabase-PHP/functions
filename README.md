@@ -1,0 +1,2 @@
+# functions
+Supabase Edge functions.
